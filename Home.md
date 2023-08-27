@@ -14,7 +14,10 @@ For the hiding spots, I knew I would want each point to be a table, so I used th
 ### Giant Orobon Patrols
 First by npcID - offset (effectively ordering the Giant Orobons 1 through 7).
 Then, by each "leg" of the patrol. Using the timestamps, I was able to see when the Giant Orobons would pause for approximately 5 seconds and split into a leg here. I went in to retail and compared timestamps to estimate which leg the Giant Orobons would spawn at:
-#### [Structured Giant Orobon Patrol Data](https://www.dropbox.com/home/Searat_Salvation%5BW%5D%20-%204%20Divers%20Rescued/pathlogs?preview=Dukilles.log)
+#### [Structured Giant Orobon Patrol Data](https://github.com/Dukilles/pathlog/wiki/Orobon_Patrol.lua)
+Next, I changed the first and last points to round Y axis down and use `.000` because `atPoint()` gets confused otherwise. I also copied the last point of each leg and pasted it to be the first point of the next leg. Using a simple timer, I was able to recreate the 5 second pause we see from retail just like the timetamped logs:
+#### [Giant_Orobon.lua](https://github.com/Dukilles/pathlog/wiki/Giant_Orobon.lua)
+
 
 ### Qiqirn Hiding Spots
 I copied these points from the raw data and structured them in a table by SW half of the map and the NE half of the map. Funny things happen when you tell them to `pathTo()` one of these points, so I just added some logic for them to go to the other half of the map prior to pathing to their target point in the event that they are in the wrong half of the map:
