@@ -7,7 +7,7 @@ Here I am just going to detail the specific project I was working on when I deci
 ## Collecting the data
 Using either the `target` or `list` mode, I went in to retail and obtained the logs for each Giant Orobon's patrols:
 #### [Raw Pathlog Data Output of Giant Orobon Patrols](https://www.dropbox.com/home/Searat_Salvation%5BW%5D%20-%204%20Divers%20Rescued/pathlogs/Grievor/Ilrusi%20Atoll/Giant%20Orobon)
-Using the `/pl point` command, I ran around the map on my local server standing in the Qiqirn Diver hiding spots and giving a brief description:
+For the hiding spots, I knew I would want each point to be a table, so I used the //pl tablepoints(tp) command. Using the `/pl point` command, I ran around the map on my local server standing in the Qiqirn Diver hiding spots and giving a brief description. For example, the first hiding spot was recorded by walking to the point on my local server and typing the command `//pl point SW half, starting area`:
 #### [Raw Pathlog Data Output of Qiqirn Hiding Spots](https://www.dropbox.com/home/Searat_Salvation%5BW%5D%20-%204%20Divers%20Rescued/pathlogs?preview=Dukilles.log) 
 
 ## Structuring the Data
@@ -17,4 +17,5 @@ Then, by each "leg" of the patrol. Using the timestamps, I was able to see when 
 #### [Structured Giant Orobon Patrol Data](https://www.dropbox.com/home/Searat_Salvation%5BW%5D%20-%204%20Divers%20Rescued/pathlogs?preview=Dukilles.log)
 
 ### Qiqirn Hiding Spots
-
+I copied these points from the raw data and structured them in a table by SW half of the map and the NE half of the map. Funny things happen when you tell them to `pathTo()` one of these points, so I just added some logic for them to go to the other half of the map prior to pathing to their target point in the event that they are in the wrong half of the map:
+#### [Structured Qiqirn Diver Hiding Points](https://github.com/Dukilles/pathlog/wiki/Qiqirn_Diver.lua)
