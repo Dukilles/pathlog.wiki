@@ -4,6 +4,11 @@
 Here I am just going to detail the specific project I was working on when I decided to make Pathlog, and how I ended up applying it to the project. I have been working on Assaults, and have previously meticulously created pathing nodes one by one using a GM command. This addon will allow developers to easily record path points and patrols with a few simple commands.
 ***
 
+## Demonstration Videos
+#### [Pathlog Target Mode](https://youtu.be/D3HuwkF82ow)
+#### [Pathlog List Mode](https://youtu.be/Iq5Kev9h0mY)
+#### [Pathlog Point](https://youtu.be/wZgZVs-v0tE)
+
 ## Collecting the data
 Using either the `target` or `list` mode, I went in to retail and obtained the logs for each Giant Orobon's patrols:
 #### [Raw Pathlog Data Output of Giant Orobon Patrols](https://www.dropbox.com/home/Searat_Salvation%5BW%5D%20-%204%20Divers%20Rescued/pathlogs/Grievor/Ilrusi%20Atoll/Giant%20Orobon)
