@@ -1,8 +1,10 @@
 
 # Pathlog Wiki
 ***
-Here I am just going to detail the specific project I was working on when I decided to make Pathlog, and how I ended up applying it to the project. I have been working on Assaults, and have previously meticulously created pathing nodes one by one using a GM command. This addon will allow developers to easily record path points and patrols with a few simple commands.
+Here I am just going to detail the specific project(s) I was working on when I decided to make Pathlog, and how I ended up applying it to the project(s). I have been working on Assaults, and have previously meticulously created pathing nodes one by one using a GM command. This addon will allow developers to easily record path points and patrols with a few simple commands.
 ***
+
+# Searat Salvation
 
 ## Demonstration Videos
 #### [Pathlog Target Mode](https://youtu.be/D3HuwkF82ow)
@@ -29,3 +31,10 @@ Here is the logic for the Giant Orobons, calling the structured table above:
 ### Qiqirn Hiding Spots
 I copied these points from the raw data and structured them in a table by SW half of the map and the NE half of the map. Funny things happen when you tell them to `pathTo()` one of these points, so I just added some logic for them to go to the other half of the map prior to pathing to their target point in the event that they are in the wrong half of the map:
 #### [Structured Qiqirn Diver Hiding Points](https://github.com/Dukilles/pathlog/wiki/Qiqirn_Diver.lua)
+
+***
+
+# Building Bridges
+## Collecting the Data
+Using `list` mode, I went in to retail 3 or 4 times solely for the purpose of running around, hiding, and soaking up as much information as possible. I knew there would be a lot of information so I had a plan to quickly parse through the information and get an idea of each Lamia's patrol and pause points:
+### []()
