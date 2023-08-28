@@ -42,6 +42,11 @@ Using `list` mode `//pl mode list`, I used the `//pl list add 17006664` command 
 ## Structuring the Data
 I knew there would be a lot of information so I tried to come up with a plan to quickly parse through the information and get an idea of each Lamia's patrol and pause points. I ended up with a simple GM command that would port me around to the various points:
 ### [Building Bridges Test Command](https://github.com/Dukilles/pathlog/wiki/bb.lua-(Building-Bridges-Test-Command))
+Step 1: Paste the pathlog data from the target mob in the table for the command.
+Step 2: Number every 5th point e.g. 5, 10, 15, 20, etc...
+Step 3: Using the command above, step through each point in the logs and mark resets or breaks in the path.
+Step 4: Evaluate the time stamps and mark pause points.
+Step 5: Compile the path, noting any gaps that will be targeted for later capture.
 
-This part of the project is on-going, but I will post the results and Lamia's logic here when it is complete:
+This part of the project is on-going, but I will post the structured data and Lamia logic here when it is complete:
 ### []()
