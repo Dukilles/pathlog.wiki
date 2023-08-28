@@ -40,5 +40,8 @@ Using `list` mode `//pl mode list`, I used the `//pl list add 17006664` command 
 ### [Raw Data Collected - Periqia - Building Bridges](https://www.dropbox.com/home/Building_Bridges/pathlogs)
 
 ## Structuring the Data
-I knew there would be a lot of information so I tried to come up with a plan to quickly parse through the information and get an idea of each Lamia's patrol and pause points. I ended up with a simple GM command that would port me around to the various points. This part of the project is on-going, but I will post the results and Lamia's logic here when it is complete:
+I knew there would be a lot of information so I tried to come up with a plan to quickly parse through the information and get an idea of each Lamia's patrol and pause points. I ended up with a simple GM command that would port me around to the various points:
+### [Building Bridges Test Command](https://github.com/Dukilles/pathlog/wiki/bb.lua-(Building-Bridges-Test-Command))
+
+This part of the project is on-going, but I will post the results and Lamia's logic here when it is complete:
 ### []()
