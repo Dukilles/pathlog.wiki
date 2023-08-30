@@ -8,6 +8,8 @@ Here I am just going to detail the specific project(s) I was working on when I d
 #### [Pathlog List Mode](https://youtu.be/Iq5Kev9h0mY)
 #### [Pathlog Point](https://youtu.be/wZgZVs-v0tE)
 ***
+## Output Settings
+#### [Output Settings](https://github.com/Dukilles/pathlog/wiki/Output-Settings)
 
 # Searat Salvation
 ## Collecting the data
