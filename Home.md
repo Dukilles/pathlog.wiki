@@ -60,3 +60,6 @@ I knew there would be a lot of information so I tried to come up with a plan to 
 
 This part of the project is on-going, but I will post the structured data and Lamia logic here when it is complete:
 ### []()
+
+***
+# Pathlog Wiki v2.0
