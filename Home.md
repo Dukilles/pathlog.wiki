@@ -62,4 +62,12 @@ This part of the project is on-going, but I will post the structured data and La
 ### []()
 
 ***
-# Pathlog Wiki v2.0
+***
+***
+# Pathlog Wiki v2.1
+# Building Bridges
+## Collecting the Data (Again, but with pathlog v2.1)
+- Using `list` mode `//pl mode list`, I used the `//pl list add 17006664` command for Lamia ID 17006664 through 17006678.
+- If/when I felt like I had obtained enough information for any specific Lamia (such as the first one encountered that has a very short patrol, basically guarding the entrance only), I removed them from the list by targeting and using the command `//pl list r`.
+- I went in to retail 3 or 4 times solely for the purpose of running around, hiding, and soaking up as much information as possible.
+### [Raw Data Collected - Periqia - Building Bridges v2.1](https://www.dropbox.com/scl/fo/ihat13ca3btjww91zt3w8/h?rlkey=szr91s6shnjcdxqo0zky1qzxq&dl=0)
