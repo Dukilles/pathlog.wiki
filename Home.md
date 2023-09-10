@@ -71,3 +71,8 @@ This part of the project is on-going, but I will post the structured data and La
 - If/when I felt like I had obtained enough information for any specific Lamia (such as the first one encountered that has a very short patrol, basically guarding the entrance only), I removed them from the list by targeting and using the command `//pl list r`.
 - I went in to retail 3 or 4 times solely for the purpose of running around, hiding, and soaking up as much information as possible.
 ### [Raw Data Collected - Periqia - Building Bridges v2.1](https://www.dropbox.com/scl/fo/ihat13ca3btjww91zt3w8/h?rlkey=szr91s6shnjcdxqo0zky1qzxq&dl=0)
+- Immediately we notice a few things:
+    - The Lamia pathlegs are not standard because they rotate in place once they get to their pause point.
+    - These path legs are easy to spot, because the point is exactly the same 3 times with a different rot.
+    - The Lamia seem to rotate to N, S, E, W when they pause.
+    - The turns appear to be about a second apart, 3 times, then the Lamia continues the patrol.
