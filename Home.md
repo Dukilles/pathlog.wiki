@@ -76,3 +76,5 @@ This part of the project is on-going, but I will post the structured data and La
     - These path legs are easy to spot, because the point is exactly the same 3 times with a different rot.
     - The Lamia seem to rotate to N, S, E, W when they pause.
     - The turns appear to be about a second apart, 3 times, then the Lamia continues the patrol.
+## Final Result
+- [Building Bridges Lamia patrols and logic](https://www.dropbox.com/home/Building_Bridges/pathlogsv2.1/Grievor/Periqia/Building_Bridges_Final)
